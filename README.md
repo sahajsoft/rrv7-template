@@ -2,7 +2,7 @@
 
 A modern, production-ready template for building full-stack React applications using React Router with comprehensive development tooling.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+[![CI](https://github.com/sahajsoft/rrv7-template/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sahajsoft/rrv7-template/actions/workflows/ci.yml)
 
 ## Features
 
