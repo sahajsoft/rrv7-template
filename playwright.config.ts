@@ -1,6 +1,6 @@
 import { defineConfig, devices } from "@playwright/test";
 
-const baseURL = "http://localhost:5173";
+const baseURL = "http://localhost:3000";
 
 export default defineConfig({
 	testDir: "./tests",
@@ -22,7 +22,7 @@ export default defineConfig({
 	],
 
 	webServer: {
-		command: "pnpm run dev",
+		command: "pnpm run preview",
 		url: baseURL,
 		reuseExistingServer: !process.env.CI,
 		stdout: "ignore",

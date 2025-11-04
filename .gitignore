@@ -12,3 +12,7 @@
 
 # CSS files (handled by Prettier, not Biome)
 *.css
+
+# Playwright
+/playwright-report/
+/test-results/

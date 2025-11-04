@@ -2,11 +2,11 @@ import { expect, test } from "@playwright/test";
 
 test("has title", async ({ page }) => {
 	await page.goto("/");
-	await expect(page).toHaveTitle(/Welcome/);
+	await expect(page).toHaveTitle(/New React Router App/);
 });
 
 test("homepage loads", async ({ page }) => {
 	await page.goto("/");
-	const heading = page.getByRole("heading", { level: 1 });
-	await expect(heading).toBeVisible();
+	const content = page.getByText("What's next?");
+	await expect(content).toBeVisible();
 });
