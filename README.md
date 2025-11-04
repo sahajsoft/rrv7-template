@@ -1,6 +1,6 @@
-# Welcome to React Router!
+# React Router 7 Template
 
-A modern, production-ready template for building full-stack React applications using React Router.
+A modern, production-ready template for building full-stack React applications using React Router with comprehensive development tooling.
 
 [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
 
@@ -11,7 +11,13 @@ A modern, production-ready template for building full-stack React applications u
 - 📦 Asset bundling and optimization
 - 🔄 Data loading and mutations
 - 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
+- 🎉 TailwindCSS v4 for styling
+- 🧪 Vitest for unit testing
+- 🎭 Playwright for E2E testing
+- ✨ Biome for linting and formatting
+- 💅 Prettier for code formatting
+- 🔍 Knip for unused code detection
+- ⚙️ GitHub Actions CI/CD pipeline
 - 📖 [React Router docs](https://reactrouter.com/)
 
 ## Getting Started
@@ -21,7 +27,7 @@ A modern, production-ready template for building full-stack React applications u
 Install the dependencies:
 
 ```bash
-npm install
+pnpm install
 ```
 
 ### Development
@@ -29,18 +35,88 @@ npm install
 Start the development server with HMR:
 
 ```bash
-npm run dev
+pnpm dev
 ```
 
 Your application will be available at `http://localhost:5173`.
+
+## Development Commands
+
+### Code Quality
+
+```bash
+# Run linting (Biome)
+pnpm lint
+
+# Fix linting issues
+pnpm lint:fix
+
+# Check code formatting (Prettier)
+pnpm prettier:check
+
+# Fix code formatting
+pnpm prettier:fix
+
+# Fix all issues (lint + format + typecheck + knip)
+pnpm fix
+
+# Detect unused dependencies and code
+pnpm knip
+```
+
+### Testing
+
+```bash
+# Run all tests (unit + E2E)
+pnpm test
+
+# Run unit tests (Vitest)
+pnpm test:unit
+
+# Run unit tests in watch mode
+pnpm test:unit:watch
+
+# Run E2E tests (Playwright)
+pnpm test:e2e
+
+# Run E2E tests in UI mode
+pnpm test:e2e:ui
+
+# Debug E2E tests
+pnpm test:e2e:debug
+```
+
+### TypeScript
+
+```bash
+# Type checking
+pnpm typecheck
+```
+
+### Verification
+
+```bash
+# Run all quality checks and tests
+pnpm verify
+```
 
 ## Building for Production
 
 Create a production build:
 
 ```bash
-npm run build
+pnpm build
 ```
+
+### Preview Production Build
+
+Build and preview the production build locally:
+
+```bash
+pnpm preview
+```
+
+This will build the application and start the production server.
 
 ## Deployment
 
@@ -78,9 +154,34 @@ Make sure to deploy the output of `npm run build`
 │   └── server/    # Server-side code
 ```
 
+## Continuous Integration
+
+This template includes a GitHub Actions CI/CD pipeline that automatically:
+
+- Runs linting checks (Biome)
+- Runs code formatting checks (Prettier)
+- Performs type checking (TypeScript)
+- Executes unit tests (Vitest)
+- Executes E2E tests (Playwright)
+- Checks for unused code (Knip)
+- Builds the application
+
+The CI pipeline runs on every push and pull request to ensure code quality.
+
 ## Styling
 
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
+This template comes with [Tailwind CSS v4](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
+
+## Tech Stack
+
+- **Framework**: React Router 7
+- **Language**: TypeScript
+- **Styling**: TailwindCSS v4
+- **Testing**: Vitest (unit) + Playwright (E2E)
+- **Linting**: Biome
+- **Formatting**: Prettier
+- **Unused Code Detection**: Knip
+- **CI/CD**: GitHub Actions
 
 ---
 
