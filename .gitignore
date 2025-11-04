@@ -1,7 +1,14 @@
 .DS_Store
 .env
 /node_modules/
+/.pnpm-store/
 
 # React Router
 /.react-router/
 /build/
+
+# Claude Code settings
+/.claude/
+
+# CSS files (handled by Prettier, not Biome)
+*.css

@@ -1,0 +1,21 @@
+# Biome handles these file types
+*.js
+*.jsx
+*.ts
+*.tsx
+*.json
+*.jsonc
+
+# Dependencies and builds
+node_modules
+.react-router
+build
+dist
+
+# Version control
+.git
+
+# Lock files
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
